@@ -1,0 +1,5 @@
+Bangun entry 3 make.fun (rebuild), jangan submit.
+Bounty slug: u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01
+Judul: Teeth Are Not a Filing System
+Kalimat final persis: At 8:26 you bit us to tell the house key from the bike key, so we locked ourselves in and left a note on the fridge: teeth are not a filing system.
+Tulis main.py stdlib yang menulis kalimat itu ke entry.txt di $MAKEFUN_OUTPUT_DIR, README dengan badge make.fun ter-link, prompt.txt, LICENSE MIT; jalankan dan verifikasi, edit revisi, jalankan lagi, commit, buat repo GitHub publik, push, pasang About, jalankan pre-submit guard sampai PASS. Jangan submit.
