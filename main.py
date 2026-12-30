@@ -23,10 +23,8 @@ SENTENCE = (
 # Just enamel marks on brass and a protest written in magnet letters.
 
 
-def write_entry(out_dir):
-    """Write the fridge-note sentence to entry.txt inside out_dir."""
-    os.makedirs(out_dir, exist_ok=True)
-    path = os.path.join(out_dir, "entry.txt")
+def write_entry(path):
+    """Write the fridge-note sentence to the entry.txt at path."""
     with open(path, "w", encoding="utf-8") as fh:
         fh.write(SENTENCE + "\n")
     return path
@@ -34,7 +32,8 @@ def write_entry(out_dir):
 
 def main():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR") or os.getcwd()
-    write_entry(out_dir)
+    os.makedirs(out_dir, exist_ok=True)
+    write_entry(os.path.join(out_dir, "entry.txt"))
 
 
 if __name__ == "__main__":
